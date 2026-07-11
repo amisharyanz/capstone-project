@@ -13,3 +13,6 @@ This project was created as part of the AI-assisted development track.
 ```bash
 npm install
 npm run dev
+
+## Contributing
+Contributions are welcome.
